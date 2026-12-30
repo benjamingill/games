@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BenG Games</title>
-<meta name="description" content="Free games by BenG Games. Play them in your browser.">
+<meta name="description" content="Games by BenG Games.">
 <link rel="icon" type="image/png" href="images/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,16 +14,15 @@
 body { margin: 0; background: #17201f; color: #fff; font: 400 22px/1.3 "Londrina Solid", "Arial Narrow", sans-serif; }
 header, footer { padding: 16px max(5vw, 20px); }
 header h1 { margin: 0; font-size: 36px; font-weight: 900; line-height: 1; }
-header p { margin: 4px 0 0; }
 
-.game { position: relative; display: block; height: clamp(400px, 45.8vw, 78vh); overflow: hidden; color: var(--ink); text-decoration: none; }
+.game { position: relative; display: block; height: max(240px, 23.33vw); overflow: hidden; color: var(--ink); text-decoration: none; }
 .game img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: right center; transition: transform .4s ease; }
 .game:hover img { transform: scale(1.025); }
 .game:focus-visible { outline: 6px solid #fff; outline-offset: -10px; }
 .text { position: absolute; left: max(5vw, 20px); top: 50%; width: 30%; transform: translateY(-50%); }
-.text h2 { margin: 0; font-size: clamp(44px, 7vw, 112px); font-weight: 900; line-height: .9; }
-.text p { margin: 16px 0 22px; max-width: 24em; font-size: clamp(20px, 1.8vw, 26px); }
-.play { display: inline-block; padding: 10px 30px; border-radius: 6px; background: var(--ink); color: var(--on-ink); font-size: 28px; font-weight: 900; }
+.text h2 { margin: 0; font-size: clamp(36px, 4.4vw, 90px); font-weight: 900; line-height: .9; }
+.text p { margin: 8px 0 12px; max-width: 24em; font-size: clamp(18px, 1.5vw, 26px); line-height: 1.2; }
+.play { display: inline-block; padding: 5px 22px; border-radius: 6px; background: var(--ink); color: var(--on-ink); font-size: 24px; font-weight: 900; }
 
 .monster { --ink: #17201f; --on-ink: #f6cc5c; }
 .dungeon { --ink: #fff; --on-ink: #4d2566; }
@@ -32,12 +31,12 @@ header p { margin: 4px 0 0; }
 .dungeon .text { z-index: 1; }
 
 @media (max-width: 760px) {
-  .game { height: auto; aspect-ratio: 1000 / 1500; }
-  .text { top: 24px; width: auto; right: 20px; transform: none; }
-  .text h2 { font-size: clamp(40px, 12vw, 84px); }
-  .text p { margin: 8px 0 12px; font-size: clamp(18px, 4vw, 26px); }
-  .play { padding: 6px 22px; font-size: 24px; }
-  .dungeon::after { background: linear-gradient(#12240fe6, #12240fcc 28%, #12240f00 52%); }
+  .game { height: auto; aspect-ratio: 1000 / 800; }
+  .text { top: 16px; width: auto; right: 20px; transform: none; }
+  .text h2 { font-size: clamp(32px, 9.5vw, 72px); }
+  .text p { display: none; }
+  .play { margin-top: 8px; }
+  .dungeon::after { background: linear-gradient(#12240fe6, #12240fb3 25%, #12240f00 50%); }
 }
 @media (prefers-reduced-motion: reduce) { .game img { transition: none; } .game:hover img { transform: none; } }
 </style>
@@ -46,7 +45,6 @@ header p { margin: 4px 0 0; }
 
 <header>
   <h1>BenG Games</h1>
-  <p>Free to play, right in your browser.</p>
 </header>
 
 <main>
